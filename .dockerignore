@@ -1,0 +1,56 @@
+# Git
+.git
+.gitignore
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Frontend
+frontend/node_modules
+frontend/.expo
+frontend/.expo-shared
+frontend/dist
+frontend/build
+
+# Python
+ml-service/venv
+ml-service/__pycache__
+ml-service/**/__pycache__
+ml-service/**/*.pyc
+ml-service/.env
+
+# Environment files
+.env
+.env.local
+*.env
+
+# Logs
+*.log
+
+# Build artifacts
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Test files
+*_test.go
+**/*_test.go
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+
+# Database
+postgres_data
+
+# Documentation (not needed in container)
+*.md
+!README.md
+
+# Docker files (don't copy other Dockerfiles)
+**/Dockerfile
+**/.dockerignore

@@ -1,0 +1,55 @@
+═══════════════════════════════════════════════════════════
+                    IBS TRACKER - QUICK START
+═══════════════════════════════════════════════════════════
+
+ONE-COMMAND SETUP:
+
+1. Make sure Ollama is running:
+   $ ollama serve
+   $ ollama pull llama3.2:latest
+
+2. Start everything:
+   $ docker compose up --build
+
+3. Open browser:
+   http://localhost:19006
+
+═══════════════════════════════════════════════════════════
+
+WHAT'S RUNNING:
+
+✓ PostgreSQL Database  → localhost:5432
+✓ Go Backend API       → localhost:8080
+✓ Python ML Service    → localhost:8001
+✓ React Native Web     → localhost:19006
+✓ Ollama (on host)     → localhost:11434
+
+═══════════════════════════════════════════════════════════
+
+STOP EVERYTHING:
+
+$ docker compose down
+
+═══════════════════════════════════════════════════════════
+
+TROUBLESHOOTING:
+
+• ML Service errors?
+  → Check Ollama is running: ollama list
+
+• Port conflicts?
+  → Change ports in docker-compose.yml
+
+• Need fresh start?
+  → docker compose down -v
+  → docker compose up --build
+
+═══════════════════════════════════════════════════════════
+
+VIEW LOGS:
+
+$ docker compose logs -f              # All services
+$ docker compose logs -f backend      # Just backend
+$ docker compose logs -f ml-service   # Just ML service
+
+═══════════════════════════════════════════════════════════
